@@ -261,6 +261,12 @@
          "enable":true
       },
       {
+         "item":"image_footer",
+         "value":"image_footer",
+         "url":"https://tpv-parameters.sp.smartpayment.com.mx/icons/BBVA_2019_1.png",
+         "enable":true
+      },
+      {
          "item":"image_ticket_stripe",
          "value":"image_stripe",
          "url":"",
